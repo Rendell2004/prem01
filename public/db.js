@@ -22,28 +22,4 @@
   const app = initializeApp(firebaseConfig);
   const analytics = getDatabase(app);
 
-        document.getElementById('submitform').addEventListener('submit' , submitform);
-        function submitform(e){
-            e.preventDefault();
-
-            var name=getInputval('name');
-             var email=getInputval('email');
-              var message=getInputval('message');
-
-              saveMessage(name,email,message);
-
-              document.getElementById('submitform').reset();
-              alert("Message Sent Successfully!");
-    
-        }
-        
-        function getInputval(id){
-            return document.getElementById(id).value;
-        }
-
-    function saveMessage(name , email , message){
-        const messageref = ref(database, 'message');
-        const newMessageref = push (messageref);
-        set(newMessageref, {name , email , message });
-    }
     
