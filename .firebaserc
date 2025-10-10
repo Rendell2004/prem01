@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "prem01-d5801",
+    "prem01": "prem01-d5801"
+  },
+  "targets": {},
+  "etags": {}
+}
